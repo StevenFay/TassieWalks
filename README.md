@@ -1,6 +1,6 @@
 # 🐾 TassieWalks
 
-A map of dog-friendly walks for a Tasmanian road trip: **Devonport → Scottsdale → Beaumaris → Arthur River → Strahan**.
+A map of dog-friendly walks for a Tasmanian road trip: **Devonport → Scottsdale → Beaumaris → Arthur River → Strahan → Tungatinah Lagoon** (Central Highlands).
 
 Everything on the map comes from two CSV files you can edit. The map uses
 **Google Maps** when you add an API key. Without a key it uses
